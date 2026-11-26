@@ -25,7 +25,7 @@ My name is **Sanghyun Kim**!
 
 | 기간 | 내용 |
 | --- | --- |
-| **2026.01 – now** | **삼성 청년 SW 아카데미 (SSAFY) 15기** · Java 전공 트랙 <br> 관통 프로젝트 최우수 🥇 · 공통 프로젝트 우수 🥉 |
+| **2026.01 – now** | **삼성 청년 SW 아카데미 (SSAFY) 15기** · Java 전공 트랙 <br> 관통 프로젝트 최우수 🥇 · 공통 프로젝트 우수 🥉 · 자율 프로젝트 우수 🥈|
 | 2024.08 – 2025.02 | **Digital Hana路 5기** · 금융서비스개발 과정 · 우수 수료 🏆 |
 | 2022.08 – 2022.12 | SK hynix 반도체 커리큘럼 이수 |
 | 2022.05 – 2022.12 | 네이버 커넥트재단 '소프트웨어야 놀자' 대학생 멘토 · 하반기 우수 수업 팀 🏆 |
@@ -49,7 +49,7 @@ My name is **Sanghyun Kim**!
 
 ## 🌱 Projects
 
-### 🌰 도토리 · **가상 경제 생태계** 기반 어린이 금융 교육 앱
+### 🌰 [도토리](https://github.com/ddingorang/dotori) · **가상 경제 생태계** 기반 어린이 금융 교육 앱
 > **Backend · Infra** · 2026.08 – 2026.09 · 6인 팀
  
 `Spring Boot` `JPA` `PostgreSQL` `Redis` `RabbitMQ` `FCM` `AWS` `Ansible` `React Native (Expo)`
