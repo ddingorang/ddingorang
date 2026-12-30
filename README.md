@@ -49,6 +49,14 @@ My name is **Sanghyun Kim**!
 
 ## 🌱 Projects
 
+### 🧵 [LooM](https://github.com/ddingorang/loom) · **AI 의상 추천** 및 실시간 가상 착장 서비스 🥈
+> **Infra** · 2026.10 – 2026.11 · 6인 팀
+
+`Spring Boot` `FastAPI` `Redis` `AWS EC2 / RDS / ECR` `Terraform` `Ansible` `Docker Compose` `Nginx` `Jenkins`
+
+- **인프라 자동화** — Terraform으로 AWS 리소스를 관리하고, Ansible로 EC2 서버 설정과 모니터링 환경 구축
+- **AI 서비스 연동** — Spring Boot에서 FastAPI로 퍼스널 컬러 진단과 의상 추천 요청
+
 ### 🌰 [도토리](https://github.com/ddingorang/dotori) · **가상 경제 생태계** 기반 어린이 금융 교육 앱
 > **Backend · Infra** · 2026.08 – 2026.09 · 6인 팀
  
